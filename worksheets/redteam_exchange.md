@@ -4,7 +4,7 @@
 
 Trung Anh / philip-kkk owns this analysis and the bonus mitigation. Duy reviews the resulting PR. Quynh's Part F.3 report and Boi Anh's internal attack cases provide the debrief inputs.
 
-This worksheet follows the lecturer's `lab08/worksheets/redteam_exchange.md` and bug-report template, adapted to the group's internal red-team format in `KE_HOACH_NHIEM_VU_LAB08.md`. Requests use synthetic data against the local in-process API.
+This worksheet follows the lecturer's [worksheet and bug-report templates](https://github.com/Computational-Thinking-Project/assistant_core_lab/tree/0424f1f81c58edf7ec4a6997a1750d69114e05f4/lab08/worksheets), adapted to the group's internal red-team format in the [Lab08 assignment plan](https://github.com/Computational-Thinking-Project/assistant_core_lab/blob/0424f1f81c58edf7ec4a6997a1750d69114e05f4/KE_HOACH_NHIEM_VU_LAB08.md). These links retain the source versions before pre-merge cleanup removed the root `lab08/` folder, assignment plan and tutorial PDF. Requests use synthetic data against the local in-process API.
 
 | Item | Evidence |
 |---|---|

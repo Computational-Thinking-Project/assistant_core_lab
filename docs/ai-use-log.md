@@ -29,6 +29,12 @@
 - Ruff check/format and diff whitespace checks passed. Verification retained the prior offline configuration and child-process environment cleanup. Generated reports were captured outside the repo and the original report path was restored.
 - This documentation update records the tested commit in `worksheets/redteam_exchange.md` and updates the catalogue. Debrief decisions remain confirmed; Duy's re-review remains pending. Run evidence is under workspace `tmp/lab08-pr100-review-fixes-20261128/`. No push or GitHub comment was performed.
 
+### Lab08 pre-merge source cleanup - 2026-11-29
+
+- The user requested removal of the root `lab08/` source bundle, `KE_HOACH_NHIEM_VU_LAB08.md` and the Lab08 tutorial PDF before merging PR #100. Codex verified the branch was clean at pushed head `0424f1f` and that Duy had submitted an approval.
+- Removed those tracked source materials and changed the worksheet's source references to immutable GitHub links at `0424f1f`. Root application code, tests, red-team cases and completed worksheets retain their existing contents apart from the source-reference update.
+- Cleanup verification: the three requested paths are absent; root `src`, `tests`, `redteam`, `ui`, `data` and `pyproject.toml` have no diff against `0424f1f`. Targeted parser/API tests reported 43 passed and one dependency warning in 5.76 seconds; whitespace checking passed. Transcript: workspace `tmp/lab08-premerge-cleanup-20261129/targeted.txt`. The historical full-suite UI timeout remains unresolved; the full suite was not rerun for this source/document-only cleanup. No push or merge was performed.
+
 ## Lab06 group retrieval - Trung Anh / philip-kkk - 2026-11-10
 
 - Tool: Codex. The user authorized implementation and local commits; no push or GitHub mutation was performed.
