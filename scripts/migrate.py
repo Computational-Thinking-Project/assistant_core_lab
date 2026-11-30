@@ -9,7 +9,6 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-
 db_path = sys.argv[1] if len(sys.argv) > 1 else "assistant.db"
 folder = Path(__file__).resolve().parents[1] / "sql" / "migrations"
 
