@@ -353,7 +353,7 @@ class AssistantService:
                     escalate=True,
                     confidence=0.0,
                 )
-            except Exception:
+            except (TypeError, ValueError):
                 return Response(answer=private_reply, intent=Intent.UNKNOWN)
 
         # Delegate to RAG if injected
