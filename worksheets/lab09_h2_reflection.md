@@ -1,0 +1,1 @@
+GitHub Actions builds the Study Assistant's API and UI images, and Docker Compose supplies the API configuration when it creates the container, illustrating the build and run separation in Twelve-Factor V. I can change an API setting in `.env` and recreate the container from the same image without rebuilding it.
